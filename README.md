@@ -1,0 +1,30 @@
+# DriftShield
+
+DriftShield keeps frontend apps (web and mobile) running when a backend API changes the shape of
+its JSON, for example renaming `emailAddress` to `email_address` and then to `emailaddress`.
+
+| Package                               | Status    |
+| ------------------------------------- | --------- |
+| [`driftshield`](packages/core) (core) | available |
+| React, Vue, Angular, React Native     | planned   |
+| Flutter (Dart)                        | planned   |
+
+- [`conformance/`](conformance): language-neutral test cases every implementation must pass.
+- [`examples/vanilla`](examples/vanilla): live drift demo.
+
+## Development
+
+```sh
+pnpm install
+pnpm build        # every package
+pnpm lint
+pnpm typecheck
+pnpm test
+pnpm size         # core bundle budget (6 kB min+gzip)
+pnpm format:check
+pnpm changeset    # describe your change for the next release
+```
+
+## License
+
+MIT

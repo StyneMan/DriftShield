@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriftShield · vanilla example</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        color: #1d2433;
+        background: #f6f7f9;
+      }
+      body {
+        max-width: 960px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      code {
+        background: #e8ebf0;
+        padding: 0.1rem 0.35rem;
+        border-radius: 4px;
+      }
+      .panels {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+      .panel {
+        background: #fff;
+        border: 2px solid #d6dbe3;
+        border-radius: 10px;
+        padding: 1rem 1.25rem;
+      }
+      .panel h2 {
+        margin-top: 0;
+        font-size: 1.05rem;
+      }
+      .email {
+        font-size: 1.4rem;
+        font-weight: 600;
+        word-break: break-all;
+      }
+      .panel.safe {
+        border-color: #2f9e6b;
+      }
+      .panel.broken {
+        border-color: #d64545;
+        background: #fff4f4;
+      }
+      .error {
+        color: #b42318;
+        font-family: ui-monospace, monospace;
+        font-size: 0.85rem;
+        min-height: 1.2em;
+      }
+      ul {
+        padding-left: 1.2rem;
+        font-family: ui-monospace, monospace;
+        font-size: 0.85rem;
+      }
+      @media (max-width: 640px) {
+        .panels {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>DriftShield: API drift demo</h1>
+    <p>
+      The mock API renames the email field every 3 seconds. Current key:
+      <code id="variant">…</code>
+    </p>
+
+    <div class="panels">
+      <section class="panel" id="naive">
+        <h2>Naive: <code>json.emailAddress.toLowerCase()</code></h2>
+        <p class="email" id="naive-email">…</p>
+        <p class="error" id="naive-error"></p>
+      </section>
+      <section class="panel safe" id="safe">
+        <h2>DriftShield: <code>safeFetch(guard, User, url)</code></h2>
+        <p class="email" id="safe-email">…</p>
+        <p>Status: <span id="safe-status">…</span></p>
+      </section>
+    </div>
+
+    <h2>Drift log (every key change)</h2>
+    <ul id="log"></ul>
+
+    <h2>Reported via <code>onDrift</code> (deduplicated)</h2>
+    <ul id="reported"></ul>
+    <p>Totals: <span id="summary">none yet</span></p>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
