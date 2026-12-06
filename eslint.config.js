@@ -2,10 +2,11 @@
 import js from "@eslint/js";
 import prettier from "eslint-config-prettier";
 import globals from "globals";
+import reactHooks from "eslint-plugin-react-hooks";
 import tseslint from "typescript-eslint";
 
 export default tseslint.config(
-  { ignores: ["**/dist/**", "**/coverage/**", "**/node_modules/**"] },
+  { ignores: ["**/dist/**", "**/coverage/**", "**/node_modules/**", "examples/*/public/**"] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {
@@ -16,7 +17,11 @@ export default tseslint.config(
     },
   },
   {
-    files: ["examples/**/*.js"],
+    files: ["**/*.{ts,tsx}"],
+    ...reactHooks.configs.flat.recommended,
+  },
+  {
+    files: ["examples/**/*.{js,ts,tsx}"],
     languageOptions: { globals: { ...globals.browser } },
   },
   {
