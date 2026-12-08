@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "description": "Stop frontend apps from crashing when a backend API changes the shape of its JSON.",
   "license": "MIT",
+  "author": "StyneMan",
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.cjs",
@@ -26,6 +27,7 @@
   },
   "files": [
     "dist",
+    "docs",
     "README.md"
   ],
   "keywords": [

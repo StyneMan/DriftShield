@@ -4,6 +4,7 @@
   "type": "module",
   "description": "DriftShield keeps frontend apps running when backend JSON changes shape.",
   "license": "MIT",
+  "author": "Stanley Nyekpeye",
   "packageManager": "pnpm@12.9.1",
   "engines": {
     "node": ">=18"
