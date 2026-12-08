@@ -1,6 +1,8 @@
 node_modules
 dist
 coverage
+.angular
+out-tsc
 pnpm-lock.yaml
 CHANGELOG.md
 examples/*/public

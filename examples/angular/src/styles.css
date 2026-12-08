@@ -1,0 +1,36 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem auto;
+  max-width: 48rem;
+  padding: 0 1rem;
+  line-height: 1.5;
+}
+nav {
+  margin-bottom: 1.5rem;
+}
+.profile {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 0.25rem 1rem;
+}
+.profile dt {
+  font-weight: 600;
+}
+.profile dd {
+  margin: 0;
+}
+.drift-panel {
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 1px dashed #b45309;
+  background: #fffbeb;
+  font-size: 0.875rem;
+}
+.drift-panel h2 {
+  margin-top: 0;
+  font-size: 1rem;
+}
+.drift-panel h2 button {
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+}

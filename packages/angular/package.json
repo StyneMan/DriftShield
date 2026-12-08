@@ -1,0 +1,52 @@
+{
+  "name": "driftshield-angular",
+  "version": "0.0.0",
+  "description": "Angular bindings for DriftShield: a provider, an HttpClient interceptor, RxJS operators and a signal of recent drift.",
+  "license": "MIT",
+  "author": "StyneMan",
+  "sideEffects": false,
+  "keywords": [
+    "angular",
+    "httpclient",
+    "interceptor",
+    "rxjs",
+    "signals",
+    "api",
+    "json",
+    "schema",
+    "drift"
+  ],
+  "scripts": {
+    "build": "ng build",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.spec.json --noEmit",
+    "test": "ng test --watch=false"
+  },
+  "dependencies": {
+    "driftshield": "workspace:*",
+    "tslib": "^2.3.0"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=17.0.0",
+    "@angular/core": ">=17.0.0",
+    "rxjs": ">=7.8.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.2.0",
+    "@angular/cli": "^21.2.0",
+    "@angular/common": "^21.2.0",
+    "@angular/compiler": "^21.2.0",
+    "@angular/compiler-cli": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "@angular/platform-browser": "^21.2.0",
+    "jsdom": "^26.1.0",
+    "ng-packagr": "^21.2.0",
+    "rxjs": "^7.8.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.0"
+  },
+  "publishConfig": {
+    "directory": "dist",
+    "linkDirectory": true
+  }
+}
