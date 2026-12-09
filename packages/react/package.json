@@ -8,9 +8,14 @@
   "sideEffects": false,
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
+  "react-native": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
+      "react-native": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
       "import": {
         "types": "./dist/index.d.ts",
         "default": "./dist/index.js"
@@ -21,6 +26,10 @@
       }
     },
     "./query": {
+      "react-native": {
+        "types": "./dist/query.d.ts",
+        "default": "./dist/query.js"
+      },
       "import": {
         "types": "./dist/query.d.ts",
         "default": "./dist/query.js"
@@ -41,6 +50,7 @@
   },
   "files": [
     "dist",
+    "query",
     "README.md"
   ],
   "keywords": [

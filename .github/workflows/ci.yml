@@ -33,5 +33,7 @@ jobs:
       - run: pnpm -r lint
       - run: pnpm -r typecheck
       - run: pnpm -r test
+      - name: React Native example bundles for Android (Metro + Hermes)
+        run: pnpm --filter @driftshield/example-react-native export:android
       - name: Bundle size (fails above 6 kB min+gzip)
         run: pnpm size

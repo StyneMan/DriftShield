@@ -1,12 +1,25 @@
 import { hasOwn } from "./util";
 
 /**
- * Canonical form of a key: Unicode NFKC, lower-case, with `_`, `-`, `.` and whitespace removed.
- * `emailAddress`, `email_address` and `email-address` all become `emailaddress`.
+ * Unicode NFKC when the engine supports it. `String.prototype.normalize` can be missing or throw
+ * on JavaScript engines built without full Unicode data (some React Native / Hermes builds), and
+ * then keys are compared without compatibility folding. Checked on every call so a polyfill
+ * installed after this module loads is still used.
+ */
+function nfkc(key: string): string {
+  try {
+    return typeof key.normalize === "function" ? key.normalize("NFKC") : key;
+  } catch {
+    return key;
+  }
+}
+
+/**
+ * Canonical form of a key: Unicode NFKC (where supported), lower-case, with `_`, `-`, `.` and
+ * whitespace removed. `emailAddress`, `email_address` and `email-address` all become `emailaddress`.
  */
 export function normalizeKey(key: string): string {
-  return key
-    .normalize("NFKC")
+  return nfkc(key)
     .toLowerCase()
     .replace(/[\s_.-]/g, "");
 }

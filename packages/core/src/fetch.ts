@@ -18,7 +18,9 @@ export interface RemoteAliasesResult {
 
 function urlOf(input: string | URL | Request): string {
   if (typeof input === "string") return input;
-  return input instanceof URL ? input.href : input.url;
+  // `URL` may be absent on minimal JavaScript runtimes; `instanceof` on a missing global throws.
+  if (typeof URL !== "undefined" && input instanceof URL) return input.href;
+  return "url" in input ? input.url : String(input);
 }
 
 function report(guard: Guard, issues: Issue[], context: DriftContext): void {

@@ -17,6 +17,36 @@ describe("normalizeKey", () => {
     expect(normalizeKey("ｅｍａｉｌＡｄｄｒｅｓｓ")).toBe("emailaddress");
     expect(normalizeKey("ﬁle_name")).toBe("filename");
   });
+
+  describe("without String.prototype.normalize (some Hermes builds)", () => {
+    const original = Object.getOwnPropertyDescriptor(String.prototype, "normalize")!;
+    const User = d.object({ emailAddress: d.string() }, { name: "User" });
+
+    it.each([
+      ["missing", undefined],
+      [
+        "throwing",
+        () => {
+          throw new RangeError("normalize is not supported");
+        },
+      ],
+    ])("still folds case and separators when normalize is %s", (_label, impl) => {
+      try {
+        if (impl)
+          Object.defineProperty(String.prototype, "normalize", { ...original, value: impl });
+        else delete (String.prototype as { normalize?: unknown }).normalize;
+
+        expect(normalizeKey("Email_Address")).toBe("emailaddress");
+        // No compatibility folding without NFKC: full-width letters stay as they are.
+        expect(normalizeKey("ｅｍａｉｌ")).toBe("ｅｍａｉｌ");
+        const guard = createGuard({ mode: "safe" });
+        expect(guard.safeParse(User, { email_address: "a@b.c" }).data.emailAddress).toBe("a@b.c");
+      } finally {
+        Object.defineProperty(String.prototype, "normalize", original);
+      }
+      expect(normalizeKey("ｅｍａｉｌ")).toBe("email");
+    });
+  });
   it("removes unicode whitespace", () => expect(normalizeKey("a b\tc")).toBe("abc"));
 });
 

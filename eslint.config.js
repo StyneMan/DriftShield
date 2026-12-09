@@ -29,7 +29,12 @@ export default tseslint.config(
   },
   {
     // React rules only where React lives: Vue composables also start with "use".
-    files: ["packages/react/**/*.{ts,tsx}", "examples/react/**/*.{ts,tsx}"],
+    files: [
+      "packages/react/**/*.{ts,tsx}",
+      "packages/react-native/**/*.{ts,tsx}",
+      "examples/react/**/*.{ts,tsx}",
+      "examples/react-native/**/*.{ts,tsx}",
+    ],
     ...reactHooks.configs.flat.recommended,
   },
   {
@@ -41,8 +46,14 @@ export default tseslint.config(
     languageOptions: { globals: { ...globals.browser } },
   },
   {
-    files: ["**/*.config.{js,ts}", "**/test/**"],
+    files: ["**/*.config.{js,ts}", "**/test/**", "**/scripts/**"],
     languageOptions: { globals: { ...globals.node } },
+  },
+  {
+    // Expo loads metro.config.js and jest.config.js as CommonJS.
+    files: ["examples/react-native/*.config.js"],
+    languageOptions: { sourceType: "commonjs" },
+    rules: { "@typescript-eslint/no-require-imports": "off" },
   },
   {
     // Test files define small fixture components inline.

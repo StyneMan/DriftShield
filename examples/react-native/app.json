@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "DriftShield RN example",
+    "slug": "driftshield-react-native-example",
+    "version": "0.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"]
+  }
+}

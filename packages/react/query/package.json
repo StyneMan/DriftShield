@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "main": "../dist/query.cjs",
+  "react-native": "../dist/query.js",
+  "module": "../dist/query.js",
+  "types": "../dist/query.d.ts"
+}

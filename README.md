@@ -9,7 +9,7 @@ its JSON, for example renaming `emailAddress` to `email_address` and then to `em
 | [`driftshield-react`](packages/react) (React)           | available |
 | [`driftshield-vue`](packages/vue) (Vue 3, Nuxt)         | available |
 | [`driftshield-angular`](packages/angular) (Angular 17+) | available |
-| React Native                                            | planned   |
+| [`driftshield-react-native`](packages/react-native)     | available |
 | Flutter (Dart)                                          | planned   |
 
 - [`conformance/`](conformance): language-neutral test cases every implementation must pass.
@@ -18,6 +18,8 @@ its JSON, for example renaming `emailAddress` to `email_address` and then to `em
 - [`examples/vue`](examples/vue): the same profile screen in Vue 3 with `<script setup>`.
 - [`examples/angular`](examples/angular): the same screen in Angular with standalone components,
   signals and the `HttpClient` interceptor.
+- [`examples/react-native`](examples/react-native): an Expo app where a renamed field is fixed
+  with remote aliases, without a rebuild.
 
 ## Development
 
