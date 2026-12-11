@@ -10,7 +10,9 @@ its JSON, for example renaming `emailAddress` to `email_address` and then to `em
 | [`driftshield-vue`](packages/vue) (Vue 3, Nuxt)         | available |
 | [`driftshield-angular`](packages/angular) (Angular 17+) | available |
 | [`driftshield-react-native`](packages/react-native)     | available |
-| Flutter (Dart)                                          | planned   |
+| Dart, Flutter: [driftshield-dart][dart]                 | available |
+
+[dart]: https://github.com/StyneMan/driftshield-dart
 
 - [`conformance/`](conformance): language-neutral test cases every implementation must pass.
 - [`examples/vanilla`](examples/vanilla): live drift demo.

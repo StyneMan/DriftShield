@@ -3,7 +3,14 @@
   "version": "0.0.0",
   "description": "Angular bindings for DriftShield: a provider, an HttpClient interceptor, RxJS operators and a signal of recent drift.",
   "license": "MIT",
-  "author": "StyneMan",
+  "author": "Stanley Nyekpeye",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StyneMan/DriftShield.git",
+    "directory": "packages/angular"
+  },
+  "homepage": "https://github.com/StyneMan/DriftShield/tree/main/packages/angular#readme",
+  "bugs": "https://github.com/StyneMan/DriftShield/issues",
   "sideEffects": false,
   "keywords": [
     "angular",
@@ -23,7 +30,7 @@
     "test": "ng test --watch=false"
   },
   "dependencies": {
-    "driftshield": "workspace:*",
+    "driftshield": "workspace:^",
     "tslib": "^2.3.0"
   },
   "peerDependencies": {

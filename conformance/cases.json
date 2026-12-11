@@ -64,6 +64,7 @@
     },
     {
       "name": "drift: full-width key is NFKC-normalised",
+      "tags": ["nfkc"],
       "schema": "User",
       "input": { "id": 1, "ｅｍａｉｌＡｄｄｒｅｓｓ": "a@b.com" },
       "expected": {

@@ -3,7 +3,14 @@
   "version": "0.0.0",
   "description": "React bindings for DriftShield: hooks, a provider and an error boundary for drift-tolerant API data.",
   "license": "MIT",
-  "author": "StyneMan",
+  "author": "Stanley Nyekpeye",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StyneMan/DriftShield.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://github.com/StyneMan/DriftShield/tree/main/packages/react#readme",
+  "bugs": "https://github.com/StyneMan/DriftShield/issues",
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.cjs",
@@ -69,7 +76,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "driftshield": "workspace:*"
+    "driftshield": "workspace:^"
   },
   "peerDependencies": {
     "@tanstack/react-query": ">=5",
