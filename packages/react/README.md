@@ -1,6 +1,6 @@
 # driftshield-react
 
-React bindings for [DriftShield](../core): keep screens rendering when a backend API changes the
+React bindings for [DriftShield](https://github.com/StyneMan/DriftShield/tree/main/packages/core): keep screens rendering when a backend API changes the
 shape of its JSON.
 
 ```tsx
@@ -133,5 +133,5 @@ drift early, but means components using these hooks throw on drift unless wrappe
 
 ## Example
 
-[`examples/react`](../../examples/react) has a profile screen against a drifting mock server,
+[`examples/react`](https://github.com/StyneMan/DriftShield/tree/main/examples/react) has a profile screen against a drifting mock server,
 a dev-only drift panel, and a TanStack Query route.

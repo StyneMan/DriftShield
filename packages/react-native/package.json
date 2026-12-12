@@ -13,6 +13,9 @@
   "bugs": "https://github.com/StyneMan/DriftShield/issues",
   "type": "module",
   "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
   "react-native": "./dist/cjs/index.js",

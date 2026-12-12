@@ -12,6 +12,9 @@
   "homepage": "https://github.com/StyneMan/DriftShield/tree/main/packages/angular#readme",
   "bugs": "https://github.com/StyneMan/DriftShield/issues",
   "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
   "keywords": [
     "angular",
     "httpclient",

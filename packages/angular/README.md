@@ -1,6 +1,6 @@
 # driftshield-angular
 
-Angular bindings for [DriftShield](../core): keep screens rendering when a backend API changes
+Angular bindings for [DriftShield](https://github.com/StyneMan/DriftShield/tree/main/packages/core): keep screens rendering when a backend API changes
 the shape of its JSON. Standalone APIs, a functional `HttpClient` interceptor, RxJS operators and
 a signal of recent drift for a dev panel.
 
@@ -166,5 +166,5 @@ The core defaults to strict mode when `NODE_ENV` is `"test"` or `"development"`.
 
 ## Example
 
-[`examples/angular`](../../examples/angular) has a profile screen against a drifting in-memory
+[`examples/angular`](https://github.com/StyneMan/DriftShield/tree/main/examples/angular) has a profile screen against a drifting in-memory
 backend and a dev-only drift panel bound to the `issues` signal.

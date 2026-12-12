@@ -1,6 +1,6 @@
 # driftshield-react-native
 
-React Native bindings for [DriftShield](../core): keep screens rendering when a backend API
+React Native bindings for [DriftShield](https://github.com/StyneMan/DriftShield/tree/main/packages/core): keep screens rendering when a backend API
 changes the shape of its JSON, and fix renamed fields from your server without shipping a new
 build.
 
@@ -53,7 +53,7 @@ export default function App() {
 
 ## One package
 
-Everything from [`driftshield-react`](../react) is re-exported: `DriftShieldProvider`,
+Everything from [`driftshield-react`](https://github.com/StyneMan/DriftShield/tree/main/packages/react) is re-exported: `DriftShieldProvider`,
 `useGuard`, `useParsed`, `useSafeFetch`, `SafeFetchError`, `isDriftError`, `createGuard`, `d`,
 `DriftError` and their types. TanStack Query helpers are at `driftshield-react-native/query`.
 

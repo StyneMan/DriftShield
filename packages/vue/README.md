@@ -1,6 +1,6 @@
 # driftshield-vue
 
-Vue 3 bindings for [DriftShield](../core): keep screens rendering when a backend API changes the
+Vue 3 bindings for [DriftShield](https://github.com/StyneMan/DriftShield/tree/main/packages/core): keep screens rendering when a backend API changes the
 shape of its JSON.
 
 ```ts
@@ -149,5 +149,5 @@ behaviour.
 
 ## Example
 
-[`examples/vue`](../../examples/vue) has a profile screen against a drifting mock server and a
+[`examples/vue`](https://github.com/StyneMan/DriftShield/tree/main/examples/vue) has a profile screen against a drifting mock server and a
 dev-only drift panel.

@@ -548,11 +548,11 @@ package root for typing your own helpers.
 
 ### Package entry points
 
-| Import                          | File                                                     |
-| ------------------------------- | -------------------------------------------------------- |
-| `import ... from "driftshield"` | `dist/index.js` (ESM)                                    |
-| `require("driftshield")`        | `dist/index.cjs` (CJS)                                   |
-| `"driftshield/global"`          | `dist/index.global.js` (IIFE, sets `window.DriftShield`) |
+| Import                           | File                                                     |
+| -------------------------------- | -------------------------------------------------------- |
+| `import ... from "driftshield"`  | `dist/index.js` (ESM)                                    |
+| `require("driftshield")`         | `dist/index.cjs` (CJS)                                   |
+| `<script>` tag (unpkg, jsDelivr) | `dist/index.global.js` (IIFE, sets `window.DriftShield`) |
 
 The package is marked `sideEffects: false`, so bundlers can drop anything you do not import.
 
