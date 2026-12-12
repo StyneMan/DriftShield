@@ -1,6 +1,6 @@
 {
   "name": "driftshield",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Stop frontend apps from crashing when a backend API changes the shape of its JSON.",
   "license": "MIT",
   "author": "Stanley Nyekpeye",

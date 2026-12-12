@@ -1,6 +1,6 @@
 {
   "name": "driftshield-react-native",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "React Native bindings for DriftShield: hooks, remote aliases with offline cache, and a dev panel.",
   "license": "MIT",
   "author": "Stanley Nyekpeye",
