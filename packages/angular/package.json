@@ -1,6 +1,6 @@
 {
   "name": "driftshield-angular",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Angular bindings for DriftShield: a provider, an HttpClient interceptor, RxJS operators and a signal of recent drift.",
   "license": "MIT",
   "author": "Stanley Nyekpeye",

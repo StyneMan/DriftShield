@@ -1,6 +1,6 @@
 {
   "name": "driftshield-vue",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Vue 3 bindings for DriftShield: a plugin, composables and an error boundary for drift-tolerant API data.",
   "license": "MIT",
   "author": "Stanley Nyekpeye",
